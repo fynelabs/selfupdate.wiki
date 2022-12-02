@@ -23,5 +23,5 @@ This scheme is really simple and the tooling for deploying it are easy to use, b
 - If the private key is lost, there is no more upgrade possible without manual intervention on the client that have been installed.
 - It is not possible to serve binary diff with this method.
 
-For all this reason, it would be interesting to implement a [TUFSource](https://theupdateframework.io/) with maybe a double public key/private key schema in place.
+For all this reason, it would be interesting to implement a [TUFSource](https://theupdateframework.io/) with maybe a double public key/private key schema in place. The issue [#16](https://github.com/fynelabs/selfupdate/issues/16) has been created to track the effort to address the limitation described in this article.
 
